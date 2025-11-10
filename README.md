@@ -1,12 +1,93 @@
-# React + Vite
+🌍 TravelConnect — React-Based Travel Booking Website
+🧠 Overview
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+TravelConnect is a modern and responsive travel booking web application built with React.js.
+It allows users to explore destinations, browse travel packages, and connect with local travel services.
+The project focuses on clean design, accessibility, and a smooth user experience.
 
-Currently, two official plugins are available:
+🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+✈️ Interactive and responsive UI built with React components
 
-## Expanding the ESLint configuration
+🏖️ Destination and package showcase using reusable card layouts
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+📞 Contact form for user inquiries (frontend integrated)
+
+📱 Fully responsive design for desktop and mobile
+
+⚙️ Upcoming backend integration for real-time booking and user authentication
+
+🛠️ Tech Stack
+
+Frontend: React.js, HTML5, CSS3, JavaScript (ES6)
+
+Styling: Tailwind CSS / Styled Components (depending on what you used)
+
+Planned Backend: Node.js + Express.js
+
+Planned Database: MongoDB
+
+📂 Folder Structure
+TravelConnect/
+│
+├── public/
+├── src/
+│   ├── components/
+│   ├── pages/
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+│
+├── package.json
+├── vite.config.js
+├── .gitignore
+└── README.md
+
+⚙️ Setup & Installation
+
+Clone this repository:
+
+git clone https://github.com/YOUR_USERNAME/TravelConnect.git
+
+
+Navigate to the project folder:
+
+cd TravelConnect
+
+
+Install dependencies:
+
+npm install
+
+
+Start the development server:
+
+npm run dev
+
+
+Open your browser and visit:
+👉 http://localhost:5173
+
+📸 Screenshots (optional)
+
+Add a few screenshots here once your UI looks ready
+Example:
+
+![Homepage Screenshot](./screenshots/home.png)
+
+🧩 Future Enhancements
+
+Add backend for bookings and user login
+
+Store travel data dynamically using MongoDB
+
+Add admin dashboard for tour management
+
+Integrate Google Maps API for location-based results
+
+👨‍💻 Author
+
+Keshav Sharma
+📧 Keshavsharma09393@gmail.com
+📍 Passionate about AI, Web Development & Accessible Tech
